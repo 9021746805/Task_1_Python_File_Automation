@@ -1,0 +1,3 @@
+Welcome to Python File Automation!
+This project demonstrates file handling.
+Python makes file operations easier.
